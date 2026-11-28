@@ -1,8 +1,15 @@
-﻿// snek.h : Include file for standard system include files,
-// or project specific include files.
-
+﻿
 #pragma once
 
-#include <iostream>
+// vsechny includy jsem presunul sem at neprekazi ve funkce.cpp
 
-// TODO: Reference additional headers your program requires here.
+#include <iostream> 
+#include "funkce.h"
+#include <vector>
+#include <cstdlib>
+#include <ctime>
+#include <conio.h>
+#include <windows.h>
+#include <fstream>
+#include <string>
+#include <algorithm>

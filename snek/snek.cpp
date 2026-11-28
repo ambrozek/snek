@@ -1,24 +1,24 @@
-﻿// snek.cpp : Defines the entry point for the application.
-//
-
+﻿
 #include "snek.h"
-#include "funkce.h"
-#include "Windows.h"
 
 using namespace std;
 
 int main()
 {
-	bool gameOver = false;
-
+	StartMenu();
+	AskPlayerName();
 	Setup();
 
-	while (!gameOver) {
+	while (!GameOver) {
 		Input();
 		Logic();
 		system("cls");
 		Draw();
 		Sleep(120);
 	}
+
+	GameOverScreen();
+	//SaveLeaderboard(); // zatim nefunguje a dela bordel v mainu
+	system("pause");
 	return 0;
 }
