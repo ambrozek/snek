@@ -1,7 +1,9 @@
 ﻿
 #pragma once
 
-#include <iostream>
+// vsechny includy jsem presunul sem at neprekazi ve funkce.cpp
+
+#include <iostream> 
 #include "funkce.h"
 #include <vector>
 #include <cstdlib>

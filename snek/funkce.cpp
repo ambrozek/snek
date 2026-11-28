@@ -45,7 +45,7 @@ static void SpawnFood()
 	} while (IsOnSnake(food.x, food.y));
 }
 
-void AskPlayerName() // [ADDED] Načte jméno hráče před startem hry
+void AskPlayerName()
 {
 	system("cls");
 	cout << "Zadej jmeno: ";

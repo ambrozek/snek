@@ -18,7 +18,7 @@ int main()
 	}
 
 	GameOverScreen();
-	//SaveLeaderboard();
+	//SaveLeaderboard(); // zatim nefunguje a dela bordel v mainu
 	system("pause");
 	return 0;
 }
